@@ -1,0 +1,2 @@
+# Amanosa
+Kiro Davanci
